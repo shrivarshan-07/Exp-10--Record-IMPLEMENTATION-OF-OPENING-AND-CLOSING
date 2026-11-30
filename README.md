@@ -108,15 +108,15 @@ plt.axis('off')
 
 ### 1. Original Input Image
 
-<img width="493" height="505" alt="image" src="https://github.com/user-attachments/assets/eee841cb-5b04-4d21-b466-231179142ab6" />
-
-
-
-### 2. Opening Operation
 
 <img width="506" height="502" alt="image" src="https://github.com/user-attachments/assets/0ccea4f9-67fa-4897-b393-c7b349bb05e5" />
 
 
+### 2. Opening Operation
+
+
+
+<img width="493" height="505" alt="image" src="https://github.com/user-attachments/assets/eee841cb-5b04-4d21-b466-231179142ab6" />
 
 ### 3. Closing Operation
 
