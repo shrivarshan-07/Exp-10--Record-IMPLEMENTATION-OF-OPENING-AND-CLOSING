@@ -69,7 +69,7 @@ image = np.zeros((500, 500, 3), dtype=np.uint8)
 
 # Add text on the image using cv2.putText
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Open and Close', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'Shrivarshan', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 
 # Create a simple square kernel (3x3)
 kernel = np.ones((3, 3), np.uint8)
@@ -92,6 +92,14 @@ opened_image = cv2.morphologyEx(image, cv2.MORPH_OPEN, kernel)
 plt.imshow(cv2.cvtColor(opened_image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB
 plt.title("Opening Operation")
 plt.axis('off')
+
+# Closing is dilation followed by erosion
+closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
+
+# Display the result of Opening
+plt.imshow(cv2.cvtColor(opened_image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB
+plt.title("Closing Operation")
+plt.axis('off')
 ```
 
 ---
@@ -100,17 +108,20 @@ plt.axis('off')
 
 ### 1. Original Input Image
 
-<img width="502" height="512" alt="image" src="https://github.com/user-attachments/assets/67746232-de2c-4d79-aca5-8bcf1ca908c5" />
+<img width="493" height="505" alt="image" src="https://github.com/user-attachments/assets/eee841cb-5b04-4d21-b466-231179142ab6" />
+
 
 
 ### 2. Opening Operation
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ab0d1cb6-8116-44fc-8997-2dd768416e18" />
+<img width="506" height="502" alt="image" src="https://github.com/user-attachments/assets/0ccea4f9-67fa-4897-b393-c7b349bb05e5" />
+
 
 
 ### 3. Closing Operation
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ce90c7e6-d0cb-429e-84f6-37c66b685d03" />
+
+<img width="502" height="506" alt="image" src="https://github.com/user-attachments/assets/369347d3-92a1-466a-b27d-f184c43c50be" />
 
 
 ---
