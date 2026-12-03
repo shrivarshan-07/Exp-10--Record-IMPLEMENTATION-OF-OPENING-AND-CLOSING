@@ -57,8 +57,9 @@ Display the original image, Opening result, and Closing result using Matplotlib.
 ## Program
 
 ```python
-# Developed By: SHRIVARSHAN P G
-# Register No: 212225240146
+## EXP-10 - IMPLEMENTATION OF EROSION AND DILATION
+## Designed By : Shrivarshan P G
+## Register No : 212225240146
 
 import cv2
 import numpy as np
